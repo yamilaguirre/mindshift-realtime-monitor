@@ -85,6 +85,8 @@ dependencies {
 
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
+    implementation(libs.hilt.work)
+    ksp(libs.hilt.work.compiler)
     implementation(libs.hilt.navigation.compose)
 
     implementation(libs.retrofit)
@@ -99,6 +101,9 @@ dependencies {
     implementation(libs.room.runtime)
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
+
+    implementation(libs.work.runtime)
+    implementation(libs.socket.io)
 
     testImplementation(libs.junit)
     testImplementation(libs.coroutines.test)
