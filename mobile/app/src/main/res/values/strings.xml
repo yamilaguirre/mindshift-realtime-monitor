@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MindShift</string>
+    <string name="anxiety_button_title">Tengo ansiedad</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="login_title">Ingresar</string>
+    <string name="login_email">Correo</string>
+    <string name="login_password">Contrasena</string>
+    <string name="login_submit">Iniciar sesion</string>
+    <string name="logout">Salir</string>
+</resources>
