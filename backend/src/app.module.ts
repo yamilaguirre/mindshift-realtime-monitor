@@ -2,11 +2,13 @@ import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { LoggerModule } from 'nestjs-pino';
 import { AuthModule } from './auth/auth.module';
+import { ClicksModule } from './clicks/clicks.module';
 import { configuration } from './config/configuration';
 import { buildLoggerOptions } from './config/logger.config';
 import { DatabaseModule } from './database/database.module';
 import { HealthModule } from './health/health.module';
 import { PatientsModule } from './patients/patients.module';
+import { QueueModule } from './queue/queue.module';
 
 @Module({
   imports: [
@@ -24,8 +26,10 @@ import { PatientsModule } from './patients/patients.module';
         ),
     }),
     DatabaseModule,
+    QueueModule,
     PatientsModule,
     AuthModule,
+    ClicksModule,
     HealthModule,
   ],
 })
